@@ -46,7 +46,7 @@ Homepage = "https://github.com/szl-holdings/szl-evidence-litellm"
 Source = "https://github.com/szl-holdings/szl-evidence-litellm"
 Issues = "https://github.com/szl-holdings/szl-evidence-litellm/issues"
 Changelog = "https://github.com/szl-holdings/szl-evidence-litellm/releases"
-Hugging Face = "https://huggingface.co/SZLHOLDINGS"
+"Hugging Face" = "https://huggingface.co/SZLHOLDINGS"
 
 
 [tool.setuptools]
