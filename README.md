@@ -38,11 +38,22 @@ changes arrived as partial syncs, most recently against `szl-platform@e9ab527c`
 `szl-platform` revision. [PROVENANCE.md](PROVENANCE.md) lists each difference.
 Development happens in the monorepo; this repo is the release surface.
 
+## Scope and data boundary
+
+The excerpt states no clinical or data-acceptance boundary. Whether the repository is non-clinical, excludes PHI or patient data, or is synthetic-only is UNKNOWN.
+
 ## Install
 
 Both packages are on PyPI: `szl-receipts` 14.0.2 and `szl-evidence-litellm`
 0.1.2, published on 2026-10-01 from the release tags at `cc4ea06`. The plugin
 depends on `szl-receipts>=14.0`, so one command installs both:
+
+## What this is NOT
+
+- The package directories are not a byte-exact copy of any one `szl-platform` revision because later changes arrived as partial syncs.
+- The PyPI releases `szl-receipts` 14.0.2 and `szl-evidence-litellm` 0.1.2 do not include the source candidates' additional persistence, shutdown, sidecar, and JSON-integrity fixes.
+- No GitHub Release has attached files; the distributions are on PyPI.
+- The committed `releases/v0.1.0/` build is not byte-identical to the 0.1.0 and 14.0.0 files uploaded to PyPI on 2026-09-30, which were rebuilt and have different SHA-256 digests.
 
 ```bash
 pip install 'szl-evidence-litellm[litellm,proxy]'
